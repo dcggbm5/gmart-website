@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)file:///C:/Users/exbaw/Downloads/gmart-pflugerville_1.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G Mart | Pflugerville, TX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./index_files/css2" rel="stylesheet">
+<style>
+  :root{
+    --red:#E4002B;
+    --blue:#003DA5;
+    --ink:#15181B;
+    --ink2:#1E2226;
+    --cream:#F7F5F1;
+    --yellow:#FFC629;
+    --line:#2A2F34;
+    --radius:2px;
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} *{animation-duration:.001ms !important;} }
+  body{margin:0; background:var(--cream); color:var(--ink); font-family:'Work Sans', sans-serif; line-height:1.6;}
+  h1,h2,h3{font-family:'Anton', sans-serif; font-weight:400; text-transform:uppercase; margin:0; letter-spacing:0.01em;}
+  a{color:inherit;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+  .mono{font-family:'Space Mono', monospace;}
+
+  .hazard{
+    height:10px;
+    background: repeating-linear-gradient(45deg, var(--yellow) 0 18px, var(--ink) 18px 36px);
+  }
+
+  header{ background:var(--ink); border-bottom:4px solid var(--red);}
+  .nav{ display:flex; align-items:center; justify-content:space-between; padding:16px 24px;}
+  .brand{ display:flex; align-items:center; gap:10px; font-family:'Anton',sans-serif; color:var(--cream); font-size:20px;}
+  .brand__mark{ width:34px; height:34px; background:var(--red); color:var(--cream); display:flex; align-items:center; justify-content:center; font-family:'Anton',sans-serif; font-size:17px; border-radius:50%; border:2px solid var(--yellow);}
+  nav.links{ display:flex; gap:26px; font-weight:600; font-size:13px; text-transform:uppercase; letter-spacing:0.05em;}
+  nav.links a{ color:#C9CDD1; text-decoration:none; border-bottom:2px solid transparent;}
+  nav.links a:hover, nav.links a:focus-visible{ color:var(--cream); border-color:var(--yellow); outline:none;}
+  .nav__cta{ background:var(--yellow); color:var(--ink); font-weight:700; font-size:13px; text-transform:uppercase; padding:10px 18px; border-radius:var(--radius); text-decoration:none;}
+  .nav__cta:hover, .nav__cta:focus-visible{ background:#ffd35c; outline:2px solid var(--cream); outline-offset:2px;}
+  .menu-toggle{ display:none; }
+  @media (max-width:860px){ nav.links{display:none;} .nav__cta{display:none;} .menu-toggle{display:block; background:none; border:1px solid var(--cream); color:var(--cream); border-radius:var(--radius); padding:8px 10px;} }
+
+  /* HERO */
+  .hero{ background:var(--ink); position:relative; overflow:hidden;}
+  .hero__inner{ max-width:var(--maxw); margin:0 auto; padding:84px 24px 70px; display:grid; grid-template-columns:1.15fr 0.85fr; gap:40px; align-items:center; position:relative; z-index:2;}
+  .eyebrow{ font-family:'Space Mono',monospace; font-size:12.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--yellow); display:block; margin-bottom:16px;}
+  .hero h1{ font-size:clamp(42px,7.4vw,80px); line-height:0.96; color:var(--cream);}
+  .hero h1 span{ color:var(--red);}
+  .hero p.sub{ font-size:18px; max-width:44ch; margin-top:20px; color:#C9CDD1;}
+  .hero__ctas{ display:flex; gap:14px; margin-top:30px; flex-wrap:wrap;}
+  .btn{ display:inline-flex; align-items:center; gap:8px; padding:14px 22px; border-radius:var(--radius); font-weight:700; font-size:14px; text-transform:uppercase; letter-spacing:0.04em; text-decoration:none; border:2px solid transparent; cursor:pointer;}
+  .btn--primary{ background:var(--red); color:var(--cream);}
+  .btn--primary:hover, .btn--primary:focus-visible{ background:#ff2d54; outline:2px solid var(--cream); outline-offset:2px;}
+  .btn--ghost{ background:transparent; color:var(--cream); border-color:rgba(255,255,255,0.35);}
+  .btn--ghost:hover, .btn--ghost:focus-visible{ background:rgba(255,255,255,0.08); outline:none;}
+
+  /* price board - signature element */
+  .board{ background:var(--ink2); border:3px solid var(--yellow); border-radius:var(--radius); padding:22px;}
+  .board__head{ font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:var(--yellow); border-bottom:1px solid var(--line); padding-bottom:10px; margin-bottom:12px;}
+  .board__row{ display:flex; justify-content:space-between; align-items:center; padding:9px 0; border-bottom:1px dashed var(--line); font-size:14px; color:#C9CDD1;}
+  .board__row:last-child{ border-bottom:none;}
+  .board__val{ font-family:'Space Mono',monospace; font-weight:700; color:var(--cream); font-size:17px;}
+  @media (max-width:900px){ .hero__inner{grid-template-columns:1fr;} }
+
+  /* SECTIONS */
+  .section{ padding:76px 0;}
+  .section--dark{ background:var(--ink2); color:var(--cream);}
+  .section-head{ max-width:640px; margin-bottom:44px;}
+  .section-head .eyebrow{ margin-bottom:12px;}
+  .section-head h2{ font-size:clamp(28px,4.6vw,42px);}
+  .section-head p{ font-size:16px; margin-top:12px; color:#57524a;}
+  .section--dark .section-head p{ color:#C9CDD1;}
+
+  .offer-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:18px;}
+  .ocard{ background:var(--ink2); color:var(--cream); border-radius:var(--radius); padding:24px; border-top:4px solid var(--red);}
+  .ocard:nth-child(2){ border-top-color:var(--yellow);}
+  .ocard:nth-child(3){ border-top-color:var(--blue);}
+  .ocard:nth-child(4){ border-top-color:var(--red);}
+  .ocard h3{ font-size:17px;}
+  .ocard p{ font-size:13.5px; color:#B7BCC1; margin-top:10px;}
+  @media (max-width:900px){ .offer-grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:560px){ .offer-grid{grid-template-columns:1fr;} }
+
+  .neighbor{ background:var(--cream); border:2px solid var(--ink); border-radius:var(--radius); padding:28px; display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap;}
+  .neighbor h3{ font-size:20px; color:var(--ink);}
+  .neighbor p{ font-size:14.5px; color:#4a4640; margin-top:6px; max-width:48ch;}
+
+  .band{ background:var(--red); color:var(--cream); padding:52px 0; text-align:center;}
+  .band h2{ font-size:clamp(26px,4vw,38px);}
+  .band p{ max-width:60ch; margin:14px auto 0; font-size:16px;}
+
+  .info__grid{ display:grid; grid-template-columns:1fr 1fr; gap:48px;}
+  table.hours{ width:100%; border-collapse:collapse; font-size:15px;}
+  table.hours td{ padding:10px 0; border-bottom:1px solid #e2ddd2;}
+  table.hours td:last-child{ text-align:right; font-family:'Space Mono',monospace;}
+  .note{ font-size:13px; color:#8a8471; margin-top:14px;}
+  .map-frame{ border:3px solid var(--ink); border-radius:var(--radius); overflow:hidden;}
+  .map-frame iframe{ display:block; width:100%; height:320px; border:0;}
+  @media (max-width:820px){ .info__grid{grid-template-columns:1fr;} }
+
+  footer{ background:var(--ink); color:#9198a0; padding:44px 0 26px;}
+  .foot__grid{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:24px;}
+  footer a{ color:var(--yellow); text-decoration:none;}
+  footer a:hover{ text-decoration:underline;}
+  .foot__bottom{ margin-top:30px; padding-top:18px; border-top:1px solid var(--line); font-size:12.5px;}
+</style>
+</head>
+<body>
+
+<div class="hazard" aria-hidden="true"></div>
+
+<header>
+  <div class="nav">
+    <div class="brand"><span class="brand__mark">G</span> G MART</div>
+    <nav class="links"><a href="file:///C:/Users/exbaw/Downloads/gmart-pflugerville_1.html#offerings">What We Offer</a><a href="file:///C:/Users/exbaw/Downloads/gmart-pflugerville_1.html#neighbors">Buddha Burger</a><a href="file:///C:/Users/exbaw/Downloads/gmart-pflugerville_1.html#hours">Hours &amp; Location</a></nav>
+    <a class="nav__cta" href="tel:5124652023">Call (512) 465-2023</a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero__inner">
+    <div>
+      <span class="eyebrow">Pflugerville, TX · Convenience Store &amp; Fuel</span>
+      <h1>G <span>Mart</span></h1>
+      <p class="sub">Gas, snacks, drinks, and vape — open early, open late, right off Pflugerville Parkway.</p>
+      <div class="hero__ctas">
+        <a class="btn btn--primary" href="tel:5124652023">Call the Store</a>
+        <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=1300+W+Pflugerville+Pkwy+Pflugerville+TX+78660" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+    </div>
+    <div class="board" aria-hidden="true">
+      <div class="board__head">Store Hours</div>
+      <div class="board__row"><span>Mon – Fri</span><span class="board__val">6 AM – 12 AM</span></div>
+      <div class="board__row"><span>Saturday</span><span class="board__val">6 AM – 1 AM</span></div>
+      <div class="board__row"><span>Sunday</span><span class="board__val">8 AM – 12 AM</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="hazard" aria-hidden="true"></div>
+
+<section class="section" id="offerings">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--red); font-family:&#39;Space Mono&#39;,monospace; font-size:13px; letter-spacing:0.1em; text-transform:uppercase;">What We Offer</span>
+      <h2>One Stop, Everything You Need</h2>
+      <p>Fuel up, grab a drink, and get in and out — right off the parkway.</p>
+    </div>
+    <div class="offer-grid">
+      <div class="ocard">
+        <h3>Fuel</h3>
+        <p>Gas pumps open around the clock during store hours — quick in, quick out.</p>
+      </div>
+      <div class="ocard">
+        <h3>Snacks &amp; Drinks</h3>
+        <p>Cold drinks, snacks, and everyday essentials, stocked and ready.</p>
+      </div>
+      <div class="ocard">
+        <h3>Vape &amp; Tobacco</h3>
+        <p>A dedicated selection with knowledgeable staff to help you find what you need.</p>
+      </div>
+      <div class="ocard">
+        <h3>Lottery &amp; ATM</h3>
+        <p>Lottery tickets and an in-store ATM, no extra stop required.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark" id="neighbors">
+  <div class="wrap">
+    <div class="neighbor">
+      <div>
+        <h3 style="color:var(--cream);">Right Next Door: Buddha Burger</h3>
+        <p style="color:#C9CDD1;">Fresh-ground beef burgers, chicken sandwiches, and shakes — sharing the same lot, same family. Fuel your car and grab lunch in one stop.</p>
+      </div>
+      <a class="btn btn--primary" href="tel:5124652023">Ask In-Store</a>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Open Early. Open Late.</h2>
+    <p>6 AM to midnight most days, 6 AM to 1 AM on Saturdays — G Mart is there when you need it.</p>
+  </div>
+</section>
+
+<section class="section" id="hours">
+  <div class="wrap info__grid">
+    <div>
+      <div class="section-head" style="margin-bottom:24px;">
+        <span class="eyebrow" style="color:var(--blue); font-family:&#39;Space Mono&#39;,monospace; font-size:13px; letter-spacing:0.1em; text-transform:uppercase;">Hours</span>
+        <h2 style="font-size:clamp(28px,4vw,36px);">When To Stop By</h2>
+      </div>
+      <table class="hours">
+        <tbody><tr><td>Monday</td><td>6:00 AM – 12:00 AM</td></tr>
+        <tr><td>Tuesday</td><td>6:00 AM – 12:00 AM</td></tr>
+        <tr><td>Wednesday</td><td>6:00 AM – 12:00 AM</td></tr>
+        <tr><td>Thursday</td><td>6:00 AM – 12:00 AM</td></tr>
+        <tr><td>Friday</td><td>6:00 AM – 12:00 AM</td></tr>
+        <tr><td>Saturday</td><td>6:00 AM – 1:00 AM</td></tr>
+        <tr><td>Sunday</td><td>8:00 AM – 12:00 AM</td></tr>
+      </tbody></table>
+      <p class="note">Hours pulled from public listings — confirm with the owner before this goes live.</p>
+      <div style="margin-top:28px;">
+        <p style="font-weight:600;">1300 W Pflugerville Pkwy, Pflugerville, TX 78660</p>
+        <p style="margin-top:4px;"><a href="tel:5124652023" style="color:var(--red); font-weight:600; text-decoration:none;">(512) 465-2023</a></p>
+      </div>
+    </div>
+    <div class="map-frame">
+      <iframe title="Map showing G Mart location" src="./index_files/maps.html" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<div class="hazard" aria-hidden="true"></div>
+
+<footer>
+  <div class="wrap foot__grid">
+    <div>
+      <div class="brand" style="color:var(--cream);"><span class="brand__mark">G</span> G MART</div>
+      <p style="margin-top:10px; max-width:32ch; font-size:14px;">1300 W Pflugerville Pkwy, Pflugerville, TX 78660</p>
+    </div>
+    <div>
+      <p style="font-size:14px; text-transform:uppercase; letter-spacing:0.05em; color:#6b7178;">Contact</p>
+      <p style="margin-top:8px;"><a href="tel:5124652023">(512) 465-2023</a></p>
+      <p style="margin-top:6px;"><a href="https://www.instagram.com/gmart_pflugerville/" target="_blank" rel="noopener">Instagram</a></p>
+    </div>
+  </div>
+  <div class="wrap foot__bottom">© 2026 G Mart, Pflugerville. Practice build — not the live site.</div>
+</footer>
+
+
+
+</body></html>
